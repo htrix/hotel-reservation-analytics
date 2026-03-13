@@ -7,3 +7,10 @@ ALL+MATERIALS+-+1/NOTES & WORKFLOW.pdf
 ALL+MATERIALS+-+1/CI-CD Deployment Materials/STEPS FOR CI-CD Deployment on Jenkins.txt
 ALL+MATERIALS+-+1/CI-CD Deployment Materials/STEPS.md
 ALL+MATERIALS+-+1/DATASET/Hotel Reservations.csv/Hotel Reservations.csv
+config/__pycache__/__init__.cpython-314.pyc
+config/__pycache__/paths_config.cpython-314.pyc
+src/__pycache__/__init__.cpython-314.pyc
+src/__pycache__/custom_exception.cpython-314.pyc
+src/__pycache__/logger.cpython-314.pyc
+utils/__pycache__/__init__.cpython-314.pyc
+utils/__pycache__/common_functions.cpython-314.pyc
