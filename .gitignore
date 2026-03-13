@@ -1,0 +1,9 @@
+venv/
+mlruns/
+logs/
+MLOPS_PROJECT_1.egg-info/
+ALL+MATERIALS+-+1/DATASET/Hotel Reservations.csv/KAGGLE LINK.txt
+ALL+MATERIALS+-+1/NOTES & WORKFLOW.pdf
+ALL+MATERIALS+-+1/CI-CD Deployment Materials/STEPS FOR CI-CD Deployment on Jenkins.txt
+ALL+MATERIALS+-+1/CI-CD Deployment Materials/STEPS.md
+ALL+MATERIALS+-+1/DATASET/Hotel Reservations.csv/Hotel Reservations.csv
