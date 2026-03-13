@@ -16,3 +16,5 @@ utils/__pycache__/__init__.cpython-314.pyc
 utils/__pycache__/common_functions.cpython-314.pyc
 artifacts/processed/processed_test.csv
 artifacts/processed/processed_train.csv
+config/__pycache__/model_params.cpython-314.pyc
+artifacts/models/lgbm_model.pkl
